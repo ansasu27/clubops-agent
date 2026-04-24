@@ -1,0 +1,32 @@
+Subject: [{{ season_label }}] {{ club_name }} — status for {{ teacher_name }}
+
+---
+
+Hi {{ teacher_name }},
+
+This is an **auto-generated** status email for **{{ club_name }}** in **{{ season_label }}**.
+
+## Logistics on file
+- **Meetings:** {{ meeting_schedule }}
+- **Room / location:** {{ room_location }}
+- **Dates:** {{ start_date }} → {{ end_date }}
+- **Target size / counted sign-ups:** {{ target_size }} / {{ enrollment_count }}
+
+## Decision context
+- **Workflow state:** {{ workflow_state }}
+{% if enrollment_decision_resolved %}
+- **Recorded enrollment resolution:** **{{ enrollment_decision_resolved }}** — this is the operational go / cancel signal after human confirmation.
+{% else %}
+- **Recorded enrollment resolution:** *(not set)*
+{% endif %}
+{% if committee_decision %}
+- **Committee label on proposal:** {{ committee_decision }}
+{% endif %}
+{% if review_headline %}
+- **Review headline:** {{ review_headline }}
+{% endif %}
+
+If any line above is wrong, update the application in ClubOps and regenerate documents.
+
+Thanks,  
+ClubOps (deterministic template)

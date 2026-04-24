@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: clubops-backend
+Version: 0.1.0
+Summary: ClubOps Agent API (MVP)
+Requires-Python: >=3.11
+Requires-Dist: alembic>=1.13
+Requires-Dist: fastapi>=0.110
+Requires-Dist: jinja2>=3.1
+Requires-Dist: psycopg2-binary>=2.9
+Requires-Dist: email-validator>=2.0
+Requires-Dist: pydantic-settings>=2.2
+Requires-Dist: python-multipart>=0.0.9
+Requires-Dist: sqlalchemy>=2.0
+Requires-Dist: uvicorn[standard]>=0.29

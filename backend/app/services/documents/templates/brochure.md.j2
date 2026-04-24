@@ -1,0 +1,25 @@
+# {{ club_name }} — family brochure ({{ season_label }})
+
+## Club snapshot
+- **Sponsor / teacher:** {{ teacher_name }} — {{ teacher_email }}
+- **Meeting schedule:** {{ meeting_schedule }}
+- **Location:** {{ room_location }}
+- **Program dates:** {{ start_date }} → {{ end_date }}
+- **Participation fee:** ${{ fee_amount }} (school demo field; not a live charge)
+
+## Enrollment posture
+- **Target roster size:** {{ target_size }}
+- **Current sign-ups (as of generation):** {{ enrollment_count }}
+- **Workflow state:** {{ workflow_state }}
+{% if enrollment_decision_resolved %}
+- **Human-confirmed offering outcome:** {{ enrollment_decision_resolved }} *(authoritative; do not infer from `DECISION_CONFIRMED` alone)*
+{% endif %}
+{% if committee_decision %}
+- **Committee review label:** {{ committee_decision }}
+{% endif %}
+{% if review_headline %}
+- **Latest review headline:** {{ review_headline }}
+{% endif %}
+
+## What families should know
+This document is **deterministically generated** from the approved application record. If details change, regenerate from the API after updates are saved.

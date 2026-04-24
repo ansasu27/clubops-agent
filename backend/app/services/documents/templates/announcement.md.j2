@@ -1,0 +1,22 @@
+# School announcement — {{ club_name }} ({{ season_label }})
+
+**To:** families and students  
+**From:** club operations (generated notice)
+
+---
+
+{{ club_name }} will meet **{{ meeting_schedule }}** in **{{ room_location }}**, running **{{ start_date }}** through **{{ end_date }}**. The sponsor is **{{ teacher_name }}** ({{ teacher_email }}).
+
+{% if enrollment_decision_resolved == "OPEN" %}
+**Status:** this club is cleared to operate for the season. Target enrollment is **{{ target_size }}** students; current sign-ups: **{{ enrollment_count }}**.
+{% elif enrollment_decision_resolved == "CANCEL" %}
+**Status:** this club offering has been **cancelled** for the season after enrollment review. Please disregard prior interest notices for this cycle.
+{% else %}
+**Status:** enrollment outcome not set on this snapshot — regenerate after the decision is confirmed in the system.
+{% endif %}
+
+{% if review_headline %}
+**Review summary:** {{ review_headline }}
+{% endif %}
+
+_Fees (demo field):_ **${{ fee_amount }}** — confirm with the school office for real billing.

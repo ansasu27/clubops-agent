@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: clubops
+      POSTGRES_PASSWORD: clubops
+      POSTGRES_DB: clubops
+    ports:
+      - "5432:5432"
+    volumes:
+      - clubops_pg_data:/var/lib/postgresql/data
+
+volumes:
+  clubops_pg_data:
